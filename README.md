@@ -60,9 +60,9 @@ This distinction is critical:
 This project bridges that gap.
 
 ## Repository Structure
-metrics/        # from-scratch implementations  
-notebooks/      # experiments and validation  
-tests/          # sanity checks against known outputs
+-roc_from_scratch.py — manual implementation of ROC curve and AUC calculation
+
+-reflection notes on implementation and learning process
 
 ## Limitations
 This project focuses on conceptual clarity and correctness, not performance optimization.
