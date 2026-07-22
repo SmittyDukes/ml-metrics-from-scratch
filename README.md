@@ -13,7 +13,8 @@ This project answers:
 - How are precision and recall computed at a low level?
 - What does ROC-AUC represent geometrically?
 - How do thresholds affect decisions, not just scores?
-- By implementing these metrics from scratch, this repository builds intuition for evaluation, calibration, and decision-making.
+
+By implementing these metrics from scratch, this repository builds intuition for evaluation, calibration, and decision-making.
 
 ## What This Repo Covers
 Classification Metrics
@@ -60,9 +61,8 @@ This distinction is critical:
 This project bridges that gap.
 
 ## Repository Structure
--roc_from_scratch.py — manual implementation of ROC curve and AUC calculation
-
--reflection notes on implementation and learning process
+- `roc_from_scratch.py` — manual implementation of ROC curve and AUC calculation
+- `reflection.md` — notes on implementation and learning process
 
 ## Limitations
 This project focuses on conceptual clarity and correctness, not performance optimization.
@@ -88,4 +88,3 @@ Understanding metrics from first principles is what allows you to:
 - detect misleading performance
 - design better thresholds
 - build safer systems
-
